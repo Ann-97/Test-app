@@ -57,3 +57,19 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+Setup instructions and SEO implementation
+
+1. I created a project named test-app using ng new test app
+2. I created 4 components in folder pages - page1,page2,page3,page4 Also created Header component which shows nav bar
+3. Each pages displays welcome message
+4. seo implementation - 3 services are used here
+seo service for calling the api
+seo Handler service -  Updates the document <title> and <meta> tags dynamically based on the current route
+seo routing service - Subscribes to Angular Router’s NavigationEnd events
+    Detects the current route and gets SEO data for that page
+    Calls SeoHandlerService to update meta tags
+User navigates to /page1 → SeoRoutingService triggers → Fetch SEO for page1 → SeoHandlerService updates meta tags.    
+
+5. Angular version - 21 is used here
